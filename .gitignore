@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+url_shortener.db
+.venv/
+*.egg-info/
